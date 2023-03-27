@@ -1,1 +1,1 @@
-**### Welcome to the Lichs_Lair_Game wiki!**
+###  Welcome to the Lichs Lair Game wiki!
