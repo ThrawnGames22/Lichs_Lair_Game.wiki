@@ -27,3 +27,5 @@ The following images use this streamlined structure, starting in the Art Repo (L
 ![FileStructure4 1](https://user-images.githubusercontent.com/74033318/228164768-3ee73b21-beb5-4bd9-aeb6-d3a04daff3e3.PNG)
 ***
 ![FileStructure4 2](https://user-images.githubusercontent.com/74033318/228164778-da5758d5-cdd4-43a5-9188-b97c61563e54.PNG)
+
+## 3D Model Filing System
