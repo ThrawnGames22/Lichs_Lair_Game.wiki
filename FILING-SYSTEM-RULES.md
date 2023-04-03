@@ -34,8 +34,8 @@ When Naming folders for 3D models they must be named in the following convention
 
 Base Model Folder:
 
+![Wiki1](https://user-images.githubusercontent.com/113761369/229439596-48e54ee9-a86a-402d-b0e3-c8de2440fb96.PNG)
 
-![](file:///D:/Wiki1.PNG)
 
 This is the folder that contains your 3D Models
 
