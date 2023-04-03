@@ -38,9 +38,19 @@ Base Model Folder:
 
 The folder highlighted is an example of a model base folder
 
+Inside that folder you **MUST** have 2 folders named Source and Textures:
+
+![Wki3](https://user-images.githubusercontent.com/113761369/229440172-5a2b7606-d419-4f07-be09-77e6e0dced83.PNG)
+
+Inside the source folder place the 3D model file as an **FBX** like so:
+
+![Wki4](https://user-images.githubusercontent.com/113761369/229440469-c41c9452-ec1b-4071-a5e1-f4a9551c7202.PNG)
 
 
-This is the folder that contains your 3D Models
+
+
+
+
 
 
 
