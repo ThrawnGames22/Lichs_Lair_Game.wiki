@@ -28,4 +28,17 @@ The following images use this streamlined structure, starting in the Art Repo (L
 ***
 ![FileStructure4 2](https://user-images.githubusercontent.com/74033318/228164778-da5758d5-cdd4-43a5-9188-b97c61563e54.PNG)
 
-## 3D Model Filing System
+## **3D Model Filing System**
+
+When Naming folders for 3D models they must be named in the following convention:
+
+Base Model Folder:
+
+![These are a number of base folders, the one highlighted is an example](file:///C:/Users/33888874/Downloads/Wki2.png)
+
+This is the folder that contains your 3D Models
+
+
+
+
+
