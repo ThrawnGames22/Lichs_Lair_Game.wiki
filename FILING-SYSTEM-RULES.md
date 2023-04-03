@@ -35,7 +35,7 @@ When Naming folders for 3D models they must be named in the following convention
 Base Model Folder:
 
 ![](file:///C:/Users/33888874/Downloads/Wki2.png)
-***
+
 
 This is the folder that contains your 3D Models
 
