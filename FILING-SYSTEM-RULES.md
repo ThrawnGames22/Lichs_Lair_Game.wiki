@@ -34,8 +34,8 @@ When Naming folders for 3D models they must be named in the following convention
 
 Base Model Folder:
 
-![](file:///C:/Users/33888874/OneDrive%20-%20Murdoch%20University/Desktop/Wiki1.PNG)
 
+![Hi](![](file:///C:/Users/33888874/OneDrive%20-%20Murdoch%20University/Desktop/Wiki1.PNG))
 
 This is the folder that contains your 3D Models
 
