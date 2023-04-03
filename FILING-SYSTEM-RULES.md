@@ -34,7 +34,10 @@ When Naming folders for 3D models they must be named in the following convention
 
 Base Model Folder:
 
-![Wiki1](https://user-images.githubusercontent.com/113761369/229439596-48e54ee9-a86a-402d-b0e3-c8de2440fb96.PNG)
+![Wki2](https://user-images.githubusercontent.com/113761369/229439879-c9711474-effd-4b80-9f2f-aacba42e7eff.PNG)
+
+The folder highlighted is an example of a model base folder
+
 
 
 This is the folder that contains your 3D Models
