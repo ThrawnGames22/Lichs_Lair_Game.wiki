@@ -53,14 +53,14 @@ The whole game uses a deep dungeon themed colour palette, with blues, reds and g
 
 Hero character designs use the colour palette below. With the array of skin tones to be chosen from *to be edited*
 
-![Hero Pallette](https://user-images.githubusercontent.com/127725811/230417505-b9617f73-3d70-4bd8-896d-eadd9614dc55.png)
+![Hero Pallette Updated](https://user-images.githubusercontent.com/127725811/230831901-aea07e91-34e9-4c59-9cea-ddc555fc6aad.png)
 ![skin tones](https://user-images.githubusercontent.com/127725811/230417616-4568f49c-3572-4a39-9e18-539b5c23fc48.png)
  
 ### Enemies
 
 Enemy characters use the colour palette below, except for minor artistic accents. The ‘starred’ bright green colour is used for power elements on an enemy design, near the head; to represent mind control from the lich within the game’s lore.
 
-![Enemy Pallette](https://user-images.githubusercontent.com/127725811/230417681-dd6d94d2-910f-47c1-9b2b-4621e6efb9e2.png)
+![Enemy Pallette Updated](https://user-images.githubusercontent.com/127725811/230831879-83b4f90e-dbf3-4ba4-b379-43e3914ca581.png)
  
 ### Environment
 
