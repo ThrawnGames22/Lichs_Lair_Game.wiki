@@ -6,6 +6,7 @@
 - Good flame physics 
 
 **Fix maybe or implement. **
+
 -These are some of the issues that needed some touch ups and fixed-
 
 - No interactions yet
