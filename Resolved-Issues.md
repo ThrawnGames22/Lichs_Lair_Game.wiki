@@ -1,3 +1,3 @@
 All Resolved Issues are posted here. ONLY RESOLVED POSTS.
 
-[Resolved_Unresolved](https://github.com/ThrawnGames22/Lichs_Lair_Game/wiki/Resolved-Unresolved)
+[Resolved_Unresolved_1](https://github.com/ThrawnGames22/Lichs_Lair_Game/wiki/Resolved-Unresolved)
