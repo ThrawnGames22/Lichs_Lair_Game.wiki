@@ -5,7 +5,7 @@
 - Dash is long – love it – (maybe shorten it a little)
 - Good flame physics 
 
-**Fix maybe or implement. **
+**Fix maybe or implement**
 
 -These are some of the issues that needed some touch ups and fixed-
 
