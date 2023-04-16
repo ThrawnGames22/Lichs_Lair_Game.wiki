@@ -1,1 +1,1 @@
-[Resolve Issues 1](https://github.com/ThrawnGames22/Lichs_Lair_Game/wiki/Resolved_Unresolved_2)
+[Resolve Issues 2](https://github.com/ThrawnGames22/Lichs_Lair_Game/wiki/Resolved_Unresolved_2)
