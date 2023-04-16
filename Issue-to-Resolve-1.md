@@ -1,1 +1,0 @@
-[Issue1](https://github.com/ThrawnGames22/Lichs_Lair_Game/wiki/Resolved_Unresolved_1)
