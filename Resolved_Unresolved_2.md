@@ -6,11 +6,11 @@ _Fixed_ - Can jump faster? – less mass? If cant its ok – its goin good.
 
 _Null_ - Combat a bit confusing – so left is spell and right is spell too – melee slash is x or e. In my opinion maybe left click for melee and right click for only spells – that way mouse is not useless when mana is depleted for spells.
 
-__Not Yet Fixed__ - Able to damage enemy with spells – interaction
+_Fixed_ - Able to damage enemy with spells – interaction
 -	Dark slash works – 
 -	Fireball – not yet
 
-_Not Yet fixed_ – or Null - Attack melee faster – faster animation maybe – cannot land hits easily without getting damaged 
+_Fixed_ - Attack melee faster – faster animation maybe – cannot land hits easily without getting damaged 
 
 _Fixed_ - Icon show only the skills being in use instead of showing all 4 on the screen. – only if you have time (not super important)
 
