@@ -1,0 +1,1 @@
+`write-up of what the gameplay will be like, as well as migrate the information on basic gameplay input - keybinds for movement, etc. to be done by Tahlia and Flynn`
