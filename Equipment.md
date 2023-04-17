@@ -1,7 +1,3 @@
-# Equipment #
-
-***
-
 ## Keywords ##
 **Mana**
 Energy source needed to cast combat spells.
