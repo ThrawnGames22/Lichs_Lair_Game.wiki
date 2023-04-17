@@ -17,3 +17,5 @@
 
 
 _Apart from building the level and rooms to fully test this out, it's looking very good overall._
+
+_**To play the game - have to go in through the menu scene - mage picker scene.**_
