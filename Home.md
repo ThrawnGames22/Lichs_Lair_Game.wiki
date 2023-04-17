@@ -1,8 +1,8 @@
-# **Welcome to the Lichs Lair Game wiki!**
+# Welcome to the Lichs Lair Game wiki!
 
 
-[Filing System and Rules](https://github.com/ThrawnGames22/Lichs_Lair_Game/wiki/FILING-SYSTEM-RULES)
+[Issue Tracker](https://github.com/ThrawnGames22/Lichs_Lair_Game/wiki/ISSUE-TRACKER)
 
-[ISSUE TRACKER](https://github.com/ThrawnGames22/Lichs_Lair_Game/wiki/ISSUE-TRACKER)
+[Style Guide](https://github.com/ThrawnGames22/Lichs_Lair_Game/wiki/Style-Guide)
 
-[Test Logs](https://github.com/ThrawnGames22/Lichs_Lair_Game/wiki/Game-Tests)
+[Characters & the Player](https://github.com/ThrawnGames22/Lichs_Lair_Game/wiki/Player)
