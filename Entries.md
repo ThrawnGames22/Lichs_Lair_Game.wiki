@@ -46,7 +46,7 @@ _**TO BE FIXED:**_
 
 ***
 
-### Issue #3 - to be continued
+## Issue #3 - to be continued
 
 _**TO BE FIXED/REVISITED:**_
 
