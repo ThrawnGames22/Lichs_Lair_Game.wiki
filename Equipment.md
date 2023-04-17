@@ -1,14 +1,14 @@
 # Keywords #
-**Mana**
+### Mana ### 
 Energy source needed to cast combat spells.
 
-**Cleave**
+### Cleave ### 
 Attack swing continues after hitting an enemy, resulting in multiple hits.
 
-**Pierce**
+### Pierce ### 
 Attack continues in a straight line after hitting an enemy, resulting in multiple hits.
 
-**Single Target**
+### Single Target ### 
 Attack stops after contacting an enemy.
 
 ***
