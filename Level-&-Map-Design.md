@@ -26,13 +26,13 @@ A boulder-like obelisk with magical carvings on it. Approach it and press 'F' to
 
 ### Act 2: Into The Darkness ###
 * 3 small rooms. Message stone and chest in the first room with traps leading into the second room.
-* Teaching players about more advanced mechanics and multiple spells. Testing previous skills in medium intensity. More Traps.
+* Focuses on teaching players about more advanced mechanics and multiple spells. Testing previous skills in medium intensity. More Traps.
 * Chest in starting room gives access to all currently available equipment.
 * Zombies in medium numbers and a few imps.
 
 ### Act 3: The Lich's Legend ###
 * One big kill arena
-* Putting the player’s skills to the test in a massive wave brawl
+* Focuses on putting the player’s skills to the test in a massive wave brawl
 * No Loot
 * Zombies in high numbers, Imps in medium numbers and a few Death Knights
 
