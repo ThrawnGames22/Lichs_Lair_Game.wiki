@@ -11,7 +11,7 @@ Rooms will be made up of 2x2m Squares. Walls are (at least) 4m high. The walls f
 ### Spike Trap ### 
 A flat trap that fills a square. Turns off and on intermittently, needs to be dashed through to beat the timing. Deals 35 damage to the player and enemies.
 
-### Message Stone ###
+### Message Stone / Tutorial Stone ###
 A boulder-like obelisk with magical carvings on it. Approach it and press 'F' to interact and reveal a message.
 
 ***
