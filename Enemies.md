@@ -1,3 +1,5 @@
+`need to add art and combine all elements of these enemy characters into the one page`
+
 # Basic #
 ### Zombie ###
 * 100 HP
