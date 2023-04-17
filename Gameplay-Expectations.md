@@ -1,1 +1,3 @@
 `write-up of what the gameplay will be like, as well as migrate the information on basic gameplay input - keybinds for movement, etc. to be done by Tahlia and Flynn`
+
+`could possibly become Gameplay Goals and put the VSlice, compared to the standards/goals for the end product so we have a part one and two going on. This will allow us to see what we are achieving and presenting in our VSlice too, so we're not going too far out of scope`
