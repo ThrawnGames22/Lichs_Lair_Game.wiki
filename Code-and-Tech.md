@@ -98,6 +98,7 @@ To remove any items, a toggle is the bottom left hand corner of the panel. Activ
 
 Most animations have a type of event action called 'Animation Events'. These events can call public methods in the scripts on these objects. 
 ![Animation Events](https://user-images.githubusercontent.com/113761369/233895828-a4322bf2-1bc5-4802-92d6-97f6c624a00e.PNG)
+_Animation Event marker indicated by the white line at the top of the timeline_
 
 
 
