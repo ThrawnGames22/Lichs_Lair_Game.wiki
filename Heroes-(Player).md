@@ -11,7 +11,6 @@ The player can walk around the map with WASD and look around with the mouse. The
 * Jump `Keybind: Space`
 * Open Inventory `Keybind: Tab`
 
-***
 
 # Vertical Slice 
 ## Red Mage 
@@ -22,16 +21,29 @@ The player can walk around the map with WASD and look around with the mouse. The
 
 > _**An adventurer who has experience wielding flames in combat, turning enemies to ashes...**_
 
-* Health:         100
-* Mana:           100
-* Speed:          Average
-* Combat Spell 1: Fireball
-* Combat Spell 2: (None)
-* Utility Spell:  (None)
-* Weapon:          Sword
-* Trinket:         (None)
-* Pet:             Chicken
-* Potion:          Health
+***
+
+**Starting Kit:**
+
+`Base HP: 100`
+
+`Base Mana: 100`
+
+`Base Speed: Average`
+
+`Combat Spell 1: Fireball`
+
+`Combat Spell 2: n/a`
+
+`Utility Spell: n/a`
+
+`Weapon: Sword`
+
+`Trinket: n/a`
+
+`Pet: Chicken`
+
+`Potion: Health`
 
 ## Shadow Wizard 
 ![image](https://user-images.githubusercontent.com/74033318/233947199-efcca952-f6a4-4270-b469-0705444e05b9.png)
@@ -43,13 +55,24 @@ The player can walk around the map with WASD and look around with the mouse. The
 
 > _**A sleepless mage plagued by the darkness, who is learning to embrace it and wield it for their advantage in combat...**_
 
-* Health:         75
-* Mana:           125
-* Speed:          Average
-* Combat Spell 1: Dark Slash
-* Combat Spell 2: (None)
-* Utility Spell:  (None)
-* Weapon:          Bow
-* Trinket:         (None)
-* Pet:             Rat
-* Potion:          Mana
+***
+
+`Base HP: 75`
+
+`Base Mana: 125`
+
+`Base Speed: Average`
+
+`Combat Spell 1: Dark Slash`
+
+`Combat Spell 2: n/a`
+
+`Utility Spell: n/a`
+
+`Weapon: Bow`
+
+`Trinket: n/a`
+
+`Pet: Rat`
+
+`Potion: Mana`
