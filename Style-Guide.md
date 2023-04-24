@@ -12,38 +12,68 @@ Concept art and thumbnailing are done on either a 1080p canvas or A4 Photoshop d
 Turnarounds for character models all use the same base file at 4200p x 2480p.
 
 ![Picture1](https://user-images.githubusercontent.com/127725811/230406310-b5ceb94d-58eb-49de-8fd0-3166aac9f6a4.png)
+> _Turnaround base by Lee_
  
-Skeleton Enemy Turnaround - Tahlia
+### Turnarounds in Action
 ![IMG_5539](https://user-images.githubusercontent.com/127725811/230405803-57a6e3eb-e45b-4ef2-adb0-f7967ec1f277.png)
+> _Zombie enemy by Tahlia_
 
-Imp Enemy Turnaround - Tahlia
- ![IMG_5607](https://user-images.githubusercontent.com/127725811/230405888-095ea3de-8985-4622-84ee-99a0009c0601.png)
+![IMG_5607](https://user-images.githubusercontent.com/127725811/230405888-095ea3de-8985-4622-84ee-99a0009c0601.png)
+> _Imp enemy by Tahlia_
+
+![image](https://user-images.githubusercontent.com/74033318/233968497-6c12d162-8c96-43ac-9bfe-a6fe79ee2dd5.png)
+> _Death Knight/Tank enemy by Tahlia_
 
 Enemies will follow the same base design turnaround, except for in the case of beefy boi whose body shape is designed over the top of the turnaround to make the character bigger and more muscular.
 
 ## Modelling
 
-Character models are built individually off of turnarounds,
-
-The poly-count for the different character models will sit between 2000-4000.
+Character models are built individually off of turnarounds, with the poly-count for the different character models sitting between 2000-4000.
 *Build sizes for the character and enemy models to be updated when used within Unity.*
 
 ### Environment
 
-The dungeon rooms are made up of 2mx2m tileable pieces *pictured below*. That will be used to create several levels worth of rooms easily by using different combinations of the pre-set builds.
+The dungeon rooms are made up of 2mx2m tileable pieces (default versions without rendering shown below) that will be used to create several levels worth of rooms easily by using different combinations of the pre-set builds.
+![image](https://user-images.githubusercontent.com/74033318/233969159-de207496-be13-4f16-b130-cc036365e05c.png)
+> _Base tiles made by Flynn_
 
 Environment pieces are built to be tiled together in order to create rooms with 4x4 tiles for different floor designs, and L-bend shapes for walls and corners. Any additional models or room accents are to be added to a 4x4 tile, in order to make them work easily with the room layouts.
 
-Inspiration *to be updated when models are complete*
-
+**Inspiration of textures for the environment, must be able to tile:**
 ![floor](https://user-images.githubusercontent.com/127725811/230417173-03a5814d-0b40-4733-9352-438b0db15bbf.jpg)
 ![wall](https://user-images.githubusercontent.com/127725811/230417201-863a7e8a-6f74-4ae2-93b7-51a7f7fd838f.jpg)
 
-### Weapons and Attacks
+**Various options for tiling textures**
+![Tiles_Pixelated](https://user-images.githubusercontent.com/74033318/233969435-dead14da-37a2-4d4a-9ca1-3057634cd86f.jpg)
+![Tiles_Paintd](https://user-images.githubusercontent.com/74033318/233969463-2af853fe-9d05-4929-a236-361b7d9274b1.jpg)
 
-Weapons
+> _Tile examples/concepts by Tahlia_
 
-Attacks
+![Untitled_Artwork 5](https://user-images.githubusercontent.com/74033318/233969530-34f35968-8a94-4052-9304-9460df8c5ade.jpg)
+![Untitled_Artwork 27](https://user-images.githubusercontent.com/74033318/233969631-0ddf1887-16bb-48f6-b1fa-2eec5529be73.jpg)
+![Untitled_Artwork](https://user-images.githubusercontent.com/74033318/233969639-f3ddea3a-cb2f-4e6a-b219-78a7290a7834.jpg)
+
+> _Tile examples/concepts by Chet_
+
+### UI, Weapons & Attacks
+
+The UI elements for our weapons and attacks were originally concepted in pixel art, as shown here:
+
+![UI_PixelArtTemp_V1](https://user-images.githubusercontent.com/74033318/233969729-7a79eac6-43e2-4388-90a6-0c996fa4cb32.png)
+
+> _Concepted by Tahlia_
+
+Now, we're leaning into a more grungey, dirtier looking set of art pieces to sit over the top of the pixelation, adding a deeper level of stylisation to our universe. We will follow this through with a hand drawn, simple style with obvious brushstrokes. UI art elements and icons will be painted digitally with a purposefully ‘sketchy’ style, examples shown below. 
+
+![HealthPotion_UI](https://user-images.githubusercontent.com/74033318/233970023-bf3f29d2-fe21-4c7c-a7dc-152037392fa1.png)
+![ManaPotion_UI](https://user-images.githubusercontent.com/74033318/233970037-1c6e18a9-44ca-4833-b336-3dd17c8a9878.png)
+![Sword_UI](https://user-images.githubusercontent.com/74033318/233970051-52cd4f1d-4f7a-43b2-8d60-2c87476c47e3.png)
+![HealthBar_FULL_sample](https://user-images.githubusercontent.com/74033318/233970092-693defbc-9b65-4f55-ad33-f2c28577ff21.png)
+
+> _Concepted by Tahlia_
+
+The ‘Character’s Journal’ element will be fully designed to appear as book filled with hand-drawn sketches and notes on game mechanics to aid the player in gameplay.
+Unlikely UI palette option
 
 ## Colours and Motifs
 
@@ -67,16 +97,3 @@ Enemy characters use the colour palette below, except for minor artistic accents
 Environment Designs will use the colour palette below. Any lanterns or sources of firelight within the environment will use the orange swatch. Any environment features that are controlled by the lich will use the green in the enemy palette.  
 
 ![Environment Pallette](https://user-images.githubusercontent.com/127725811/230417735-127eaf5c-8019-4f73-9f37-08afa7248d62.png)
-
-### UI 
-
-UI will follow a hand drawn, simple style. UI art elements and icons will be painted digitally with a purposefully ‘sketchy’ style. 
-
-Icons all have a basic painted style, with obvious brushstrokes.
-
-![Fireball_Ready](https://user-images.githubusercontent.com/127725811/230417903-15098b54-d8c6-479f-a490-df6535e02148.png)
-![IMG_5619](https://user-images.githubusercontent.com/127725811/230417931-8eaea92e-bf49-45ad-a435-a5f9f297816d.png)
-
-The ‘Character’s Journal’ element will be fully designed to appear as book filled with hand-drawn sketches and notes on game mechanics to aid the player in gameplay.
-Unlikely UI palette option
- 
