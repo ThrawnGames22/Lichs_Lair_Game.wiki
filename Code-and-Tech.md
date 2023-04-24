@@ -6,6 +6,7 @@
 * Variables
 * Animator
 * DataFile
+* RigidBody
 
 ## Player System
 
