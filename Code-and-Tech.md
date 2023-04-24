@@ -42,4 +42,20 @@ Health, Mana bars and coins are based on max and current values that are updated
 The inventory panel is controlled by a toggle using the TAB button.
 
 
+## Inventory System
+
+The most complex and crucial aspect about Lich's Lair is the Inventory System. 
+
+The Inventory system code is broken up into different parts
+
+* Items
+* Picking Up items
+* Storing Items
+* Using Items
+* Destroying Items
+* Equipping Items
+
+
+
+
 
