@@ -49,6 +49,7 @@ The most complex and crucial aspect about Lich's Lair is the Inventory System.
 The Inventory system code is broken up into different parts
 
 * Items
+* Inventory Panel
 * Picking Up items
 * Storing Items
 * Using Items
@@ -64,11 +65,19 @@ Items are created using a scriptable Object which contains various Enum types ba
 
 The item script will then be called by a ItemController Script, that s attached to a prefab object which then holds the variables for when the player picks the item up.
 
-### Inevntory Panel
+### Inevntory Panel and Storing Items
 
 The Inventory panel is controlled by a InventoryManager, which controls the equipping, using and removing of objects. Whenever the player picks up an item, that item is stored as a prefab that is filled with values like 'ItemSprite, amount or name. This prefab is then added to a neat grid layout on the inventory panel. When opening the inventory, a method is called to list and show the current items in the inventory, in any event the inventory duplicates objects on opening due to the list items method, the inventory calls a method called ListItems, which removes any duplicated objects and keeps the original.
 
 To remove any items, a toggle is the bottom left hand corner of the panel. Activating this toggle will show a delete button beside the item. This mechanic is placed here to allow the player to either lock or unlock items to prevent deletion by accident.
+
+### Picking Up Items
+
+As said above, when a player picks up and item, the prefab of the item is destroyed where as the item file that was contained is turned into its own prefab which will be shown in the inventory panel.
+
+### Using Items
+
+Depending on whether the item is usable, that item will have some sort of value or attribute that can change the player's values or variables for a certain time. for example a piece of magical food that increases damage negation for a certain time. 
 
 ### Equiping Items: To Be Implemented
 
