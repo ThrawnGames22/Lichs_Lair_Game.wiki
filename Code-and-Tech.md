@@ -92,7 +92,7 @@ To remove any items, a toggle is the bottom left hand corner of the panel. Activ
 
 ### Equiping Items: To Be Implemented
 
-## Environment and Events
+## Events
 
 ### Animation Events
 
@@ -102,7 +102,15 @@ _Animation Event marker indicated by the white line at the top of the timeline_
 
 Having Animation events on objects like the enemy or player weapons can be used to prevent accidental collision objects from apllying damage values at undesirable times or otherwise making it timed damage windows. 
 
-### Environment
+## Environment
 
 There are many interactables in the the world of Lich's Lair, from chests, doors, ilicit glowy mushrooms and creepy coffins that contain the dead. each of these objects will have its own unique script that contains variables and animator controllers that allow the player to interact with. 
+
+### Breakable Objects
+
+Some objects like Vases, large braziers, hanging skeletons and wooden barrels can be broken by either using magic or weapons. each breakable object will have a script on it that contains two GameObjects: 
+* Original Object(Static or intact)
+* Broken Object(Different Mesh parts and Rigidbody)
+
+when either a weapon or magic spell hits these objects, the script will swap out the intact object with the broken object with the GameObject.SetActive() method. 
 
