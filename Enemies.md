@@ -3,6 +3,7 @@
 ## Basic Enemies
 ### Zombie (Grunt)
 ![image](https://user-images.githubusercontent.com/74033318/233944321-224e03fc-039f-478d-a4fd-fcb065f2bce4.png)
+![image](https://user-images.githubusercontent.com/74033318/233976175-7a6913eb-9979-4211-b859-8d3ff2459131.png)
 
 > _Concept art done by Tahlia, 3D model done by Flynn_
 
@@ -18,6 +19,7 @@
 
 ### Imp (Mobile/Squishy)
 ![image](https://user-images.githubusercontent.com/74033318/233944716-2fda56e3-5395-4746-987f-83cf1057878a.png)
+![image](https://user-images.githubusercontent.com/74033318/233974834-363289ab-19e8-4aab-b667-ba4e770cf51b.png)
 
 > _Concept art by Tahlia, 3D model done by Flynn_
 
