@@ -7,6 +7,7 @@
 * Animator
 * DataFile
 * RigidBody
+* Custom Editor
 
 ## Player System
 
@@ -114,6 +115,12 @@ Some objects like Vases, large braziers, hanging skeletons and wooden barrels ca
 * Broken Object(Different Mesh parts and Rigidbody)
 
 when either a weapon or magic spell hits these objects, the script will swap out the intact object with the broken object with the GameObject.SetActive() method. 
+
+## Custom Editors
+
+Custom Editors is a very useful coding technique that is used to show or add in custom variables in the inspector. The EnemyController script and Item script uses this to show and hide variables based on the chosen Enum Type.
+
+For example if I created an item and wanted it to be 'Gold' but only show attributes based on that type, I could write a custom editor section below the item script that can show the variables for that type and hide others for other types. 
 
 
 # Useful Links
