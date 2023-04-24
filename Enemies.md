@@ -4,7 +4,7 @@
 ### Zombie (Grunt)
 ![image](https://user-images.githubusercontent.com/74033318/233944321-224e03fc-039f-478d-a4fd-fcb065f2bce4.png)
 
-> _Concept art done by Tahlia_
+> _Concept art done by Tahlia, 3D model done by Flynn_
 
 > _An undead knight raised by the Lich to be bodies to throw in the way of adventurers, slowing them down or potentially overwhelming them in waves..._
 
@@ -19,7 +19,7 @@
 ### Imp (Mobile/Squishy)
 ![image](https://user-images.githubusercontent.com/74033318/233944716-2fda56e3-5395-4746-987f-83cf1057878a.png)
 
-> _Concept art by Tahlia_
+> _Concept art by Tahlia, 3D model done by Flynn_
 
 > _A summoned demonic entity that bows to the Lich, finding great entertainment in torturing adventurers who enter the Lair..._
 
@@ -32,9 +32,10 @@
 `Attack Style: tracks quickly toward the player, uses basic swipe attacks`
 
 ### Death Knight (Tank)
-![image](https://user-images.githubusercontent.com/74033318/233945315-0de63f62-f787-47e1-bf8a-303637cf1c0f.png)
+![image](https://user-images.githubusercontent.com/74033318/233945315-0de63f62-f787-47e1-bf8a-303637cf1c0f.png) 
+![image](https://user-images.githubusercontent.com/74033318/233946110-afc4c50f-ebfb-4328-9f29-34d5df40748f.png)
 
-> _Turnaround by Tahlia_
+> _Turnaround by Tahlia, 3D model done by Flynn_
 
 > _The larger, more menacing brute created by the Lich, fusing together an undead knight's body with a demonic soul. All it knows to do is kill..._
 
