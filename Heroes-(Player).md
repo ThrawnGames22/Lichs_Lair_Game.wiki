@@ -15,6 +15,11 @@ The player can walk around the map with WASD and look around with the mouse. The
 
 # Vertical Slice 
 ## Red Mage 
+![image](https://user-images.githubusercontent.com/74033318/233947066-f85422b3-6bb7-40d0-ab1a-bc34d4fa6b28.png)
+![image](https://user-images.githubusercontent.com/74033318/233946571-3ac626ec-8fe1-4cbb-a5e7-eedc9ea293a3.png)
+
+> _Concept art by Lee, 3D model by Flynn_
+
 * Health:         100
 * Mana:           100
 * Speed:          Average
@@ -27,6 +32,13 @@ The player can walk around the map with WASD and look around with the mouse. The
 * Potion:          Health
 
 ## Shadow Wizard 
+![image](https://user-images.githubusercontent.com/74033318/233947199-efcca952-f6a4-4270-b469-0705444e05b9.png)
+![image](https://user-images.githubusercontent.com/74033318/233947265-646f325a-07b5-4012-8d4e-e0fcb1fa303f.png)
+![image](https://user-images.githubusercontent.com/74033318/233947572-9c9b4416-805c-43cc-aaa5-9eef185df779.png)
+![image](https://user-images.githubusercontent.com/74033318/233946393-20ecc66d-a762-4656-b42a-aa45d91296d7.png)
+
+> _Concept art + Turnaround by Lee, 3D model by Flynn_
+
 * Health:         75
 * Mana:           125
 * Speed:          Average
