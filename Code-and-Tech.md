@@ -16,6 +16,8 @@ Like with the Player Controller, Health values rely on the player scriptable obj
 
 ## Enemy System
 
+### Enemy Movement and Aniamtion.
+
 The enemy system works and relies on a NavMeshAgent, which is a core component for making various AI move. Enemies will need a specific Target (in this case the player) to find and chase. When an enemy is within a certain range, The Animator Component will switch between idle to an attack animation whilst close to the player.
 
 ### Enemy Types
@@ -25,3 +27,8 @@ Enemies Types are defined using a Scriptable Object that acts as a 'Data Script'
 * Movement Speed
 * Type (Tank, Grunt, Boss, Ranged)
 * Etc 
+
+## UI
+
+### HUD Overlay
+![Hud](https://user-images.githubusercontent.com/113761369/233891105-a2dbff63-087d-4556-a9ca-0a5283fb5200.PNG)
