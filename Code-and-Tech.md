@@ -1,5 +1,12 @@
 # Core Attributes
 
+## Keywords
+* Scriptable Object
+* Method
+* Variables
+* Animator
+* DataFile
+
 ## Player System
 
 ### Player Movement
