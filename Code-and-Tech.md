@@ -1,8 +1,14 @@
 # Core Attributes
 
-## Character Movement
+## Player System
+
+### Player Movement
 
 Character movement is based on modifying the values of the Unity Character Controller, allowing smooth and more directional movement. Rather than using a Rigidbody.Addforce, we call the movement based on the character controller then multiply it by a speed value. For smooth realtime movement, instead of calling our functions using the Update() method which calls every frame, we use FixedUpdate() so eveything is called by a fixed framerate in the editor. This prevents lag spikes and jittering in player movement.
+
+### Player Type (Mage Type)
+
+A majority of the game itself implements types of scripts called 'Scriptable Objects', which can be used to store various attributes and variables that can be loaded in to a specific GameObject via another script. The Game allows you to pick one out of three different starter Mages. We could just edit each of the player variables via its script based on it prefab, but we found it easier to let a datafile fill out the information on startup. 
 
 ## Enemy System
 
