@@ -31,4 +31,5 @@ Enemies Types are defined using a Scriptable Object that acts as a 'Data Script'
 ## UI
 
 ### HUD Overlay
-![Hud](https://user-images.githubusercontent.com/113761369/233891105-a2dbff63-087d-4556-a9ca-0a5283fb5200.PNG)
+![Hud explained](https://user-images.githubusercontent.com/113761369/233891912-6adb36bd-53df-4530-82ef-c064776fe431.jpg)
+
