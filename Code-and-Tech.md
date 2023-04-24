@@ -13,7 +13,7 @@
 
 ### Player Movement
 
-Character movement is based on modifying the values of the Unity Character Controller, allowing smooth and more directional movement. Rather than using a Rigidbody.Addforce, we call the movement based on the character controller then multiply it by a speed value. For smooth realtime movement, instead of calling our functions using the Update() method which calls every frame, we use FixedUpdate() so eveything is called by a fixed framerate in the editor. This prevents lag spikes and jittering in player movement.
+Character movement is based on modifying the values of the Unity Character Controller, allowing smooth and more directional movement. Rather than using a Rigidbody.Addforce, we call the movement based on the character controller then multiply it by a speed value. For smooth realtime movement (instead of calling our functions using the Update() method which calls every frame), we use FixedUpdate() so everything is called by a fixed framerate in the editor. This prevents lag spikes and jittering in player movement.
 
 ### Player Type (Mage Type)
 
@@ -25,7 +25,7 @@ Like with the Player Controller, Health values rely on the player scriptable obj
 
 ## Enemy System
 
-### Enemy Movement and Aniamtion.
+### Enemy Movement and Animation
 
 The enemy system works and relies on a NavMeshAgent, which is a core component for making various AI move. Enemies will need a specific Target (in this case the player) to find and chase. When an enemy is within a certain range, The Animator Component will switch between idle to an attack animation whilst close to the player.
 
@@ -75,7 +75,7 @@ Items are created using a scriptable Object which contains various Enum types ba
 
 The item script will then be called by a ItemController Script, that s attached to a prefab object which then holds the variables for when the player picks the item up.
 
-### Inevntory Panel and Storing Items
+### Inventory Panel and Storing Items
 
 The Inventory panel is controlled by a InventoryManager, which controls the equipping, using and removing of objects. Whenever the player picks up an item, that item is stored as a prefab that is filled with values like 'ItemSprite, amount or name. This prefab is then added to a neat grid layout on the inventory panel. When opening the inventory, a method is called to list and show the current items in the inventory, in any event the inventory duplicates objects on opening due to the list items method, the inventory calls a method called ListItems, which removes any duplicated objects and keeps the original.
 
@@ -93,7 +93,7 @@ Depending on whether the item is usable, that item will have some sort of value 
 
 To remove any items, a toggle is the bottom left hand corner of the panel. Activating this toggle will show a delete button beside the item. This mechanic is placed here to allow the player to either lock or unlock items to prevent deletion by accident.
 
-### Equiping Items: To Be Implemented
+### Equipping Items: To Be Implemented
 
 ## Events
 
@@ -107,7 +107,7 @@ Having Animation events on objects like the enemy or player weapons can be used 
 
 ## Environment
 
-There are many interactables in the the world of Lich's Lair, from chests, doors, ilicit glowy mushrooms and creepy coffins that contain the dead. each of these objects will have its own unique script that contains variables and animator controllers that allow the player to interact with. 
+There are many interactable objects in the the world of Lich's Lair, from chests, doors, illicit glowy mushrooms or creepy coffins that contain the dead. Each of these objects will have its own unique script that contains variables and animator controllers that allow the player to interact with. 
 
 ### Breakable Objects
 
@@ -115,7 +115,7 @@ Some objects like Vases, large braziers, hanging skeletons and wooden barrels ca
 * Original Object(Static or intact)
 * Broken Object(Different Mesh parts and Rigidbody)
 
-when either a weapon or magic spell hits these objects, the script will swap out the intact object with the broken object with the GameObject.SetActive() method. 
+When either a weapon or magic spell hits these objects, the script will swap out the intact object with the broken object with the GameObject.SetActive() method. 
 
 ## Custom Editors
 
