@@ -6,7 +6,7 @@
 
 > _Concept art done by Tahlia, 3D model done by Flynn_
 
-> _An undead knight raised by the Lich to be bodies to throw in the way of adventurers, slowing them down or potentially overwhelming them in waves..._
+> _**An undead knight raised by the Lich to be bodies to throw in the way of adventurers, slowing them down or potentially overwhelming them in waves...**_
 
 `Base HP: 100`
 
@@ -21,7 +21,7 @@
 
 > _Concept art by Tahlia, 3D model done by Flynn_
 
-> _A summoned demonic entity that bows to the Lich, finding great entertainment in torturing adventurers who enter the Lair..._
+> _**A summoned demonic entity that bows to the Lich, finding great entertainment in torturing adventurers who enter the Lair...**_
 
 `Base HP: 70`
 
@@ -37,7 +37,7 @@
 
 > _Turnaround by Tahlia, 3D model done by Flynn_
 
-> _The larger, more menacing brute created by the Lich, fusing together an undead knight's body with a demonic soul. All it knows to do is kill..._
+> _**The larger, more menacing brute created by the Lich, fusing together an undead knight's body with a demonic soul. All it knows to do is kill...**_
 
 `Base HP: 200`
 
