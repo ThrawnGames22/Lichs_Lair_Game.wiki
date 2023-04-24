@@ -41,6 +41,7 @@ Enemies Types are defined using a Scriptable Object that acts as a 'Data Script'
 
 ### HUD Overlay
 ![Hud explained](https://user-images.githubusercontent.com/113761369/233891912-6adb36bd-53df-4530-82ef-c064776fe431.jpg)
+_Lich's Lair UI Overlay_
 
 ### HUD Mechanics
 
