@@ -55,6 +55,13 @@ The Inventory system code is broken up into different parts
 * Destroying Items
 * Equipping Items
 
+### Items
+
+Items are created using a scriptable Object which contains various Enum types based on its item type. examples of item types would be:
+* Gold
+* Weapon
+* EXP Book(Not Added)
+
 
 
 
