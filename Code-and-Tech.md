@@ -8,7 +8,11 @@ Character movement is based on modifying the values of the Unity Character Contr
 
 ### Player Type (Mage Type)
 
-A majority of the game itself implements types of scripts called 'Scriptable Objects', which can be used to store various attributes and variables that can be loaded in to a specific GameObject via another script. The Game allows you to pick one out of three different starter Mages. We could just edit each of the player variables via its script based on it prefab, but we found it easier to let a datafile fill out the information on startup. 
+A majority of the game itself implements types of scripts called 'Scriptable Objects', which can be used to store various attributes and variables that can be loaded in to a specific GameObject via another script. The Game allows you to pick one out of three different starter Mages. We could just edit each of the player variables via its script based on it prefab, but we found it easier to let a datafile fill out the information on startup, then values can be changed in the script when the player progresses.
+
+### Player Health
+
+Like with the Player Controller, Health values rely on the player scriptable object file. Health can be decreased by enemy given by a void method called TakeDamage(int value). the reason for adding the value int inside the method brackets is so any other script can use that value variable easily rather than changing it originally.
 
 ## Enemy System
 
