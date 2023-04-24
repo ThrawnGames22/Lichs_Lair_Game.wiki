@@ -94,7 +94,7 @@ To remove any items, a toggle is the bottom left hand corner of the panel. Activ
 
 ## Environment and Events
 
-### Aniamtions
+### Animation Events
 
 Most animations have a type of event action called 'Animation Events'. These events can call public methods in the scripts on these objects. 
 ![Animation Events](https://user-images.githubusercontent.com/113761369/233895828-a4322bf2-1bc5-4802-92d6-97f6c624a00e.PNG)
@@ -102,5 +102,7 @@ _Animation Event marker indicated by the white line at the top of the timeline_
 
 Having Animation events on objects like the enemy or player weapons can be used to prevent accidental collision objects from apllying damage values at undesirable times or otherwise making it timed damage windows. 
 
+### Environment
 
+There are many interactables in the the world of Lich's Lair, from chests, doors, ilicit glowy mushrooms and creepy coffins that contain the dead. each of these objects will have its own unique script that contains variables and animator controllers that allow the player to interact with. 
 
