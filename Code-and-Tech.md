@@ -116,7 +116,7 @@ Some objects like Vases, large braziers, hanging skeletons and wooden barrels ca
 when either a weapon or magic spell hits these objects, the script will swap out the intact object with the broken object with the GameObject.SetActive() method. 
 
 
-Useful Links
+# Useful Links
 
 https://blog.logrocket.com/update-vs-fixedupdate-vs-lateupdate-in-unity/#:~:text=There%20are%20two%20main%20concepts,Update%20functions%20have%20been%20called.
 
