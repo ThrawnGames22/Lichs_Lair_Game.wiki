@@ -64,7 +64,13 @@ Items are created using a scriptable Object which contains various Enum types ba
 
 The item script will then be called by a ItemController Script, that s attached to a prefab object which then holds the variables for when the player picks the item up.
 
+### Inevntory Panel
+
 The Inventory panel is controlled by a InventoryManager, which controls the equipping, using and removing of objects. Whenever the player picks up an item, that item is stored as a prefab that is filled with values like 'ItemSprite, amount or name. This prefab is then added to a neat grid layout on the inventory panel. When opening the inventory, a method is called to list and show the current items in the inventory, in any event the inventory duplicates objects on opening due to the list items method, the inventory calls a method called ListItems, which removes any duplicated objects and keeps the original.
+
+To remove any items, a toggle is the bottom left hand corner of the panel. Activating this toggle will show a delete button beside the item. This mechanic is placed here to allow the player to either lock or unlock items to prevent deletion by accident.
+
+### Equiping Items: To Be Implemented
 
 
 
