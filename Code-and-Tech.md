@@ -100,7 +100,7 @@ Most animations have a type of event action called 'Animation Events'. These eve
 ![Animation Events](https://user-images.githubusercontent.com/113761369/233895828-a4322bf2-1bc5-4802-92d6-97f6c624a00e.PNG)
 _Animation Event marker indicated by the white line at the top of the timeline_
 
-Having Animation events on objects like the enemy or player weapons can be used to prevent accidental collision objects from apllying damage values at undesirable times e.g Timed damage windows. 
+Having Animation events on objects like the enemy or player weapons can be used to prevent accidental collision objects from apllying damage values at undesirable times or otherwise making it timed damage windows. 
 
 
 
