@@ -92,7 +92,11 @@ To remove any items, a toggle is the bottom left hand corner of the panel. Activ
 
 ### Equiping Items: To Be Implemented
 
+## Environment and Events
 
+### Aniamtions
 
+Most animations have a type of event action called 'Animation Events'. These events can call public methods in the scripts on these objects. 
+![Uploading Animation Events.PNG…]()
 
 
