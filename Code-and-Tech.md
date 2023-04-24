@@ -33,3 +33,13 @@ Enemies Types are defined using a Scriptable Object that acts as a 'Data Script'
 ### HUD Overlay
 ![Hud explained](https://user-images.githubusercontent.com/113761369/233891912-6adb36bd-53df-4530-82ef-c064776fe431.jpg)
 
+### HUD Mechanics
+
+HUD variables such as the weapon/spell slots are controlled by current spells and weapons the player has equipped, as well as its cooldown sliders that are controlled by the cooldown timers. 
+
+Health, Mana bars and coins are based on max and current values that are updated throughout gameplay.
+
+The inventory panel is controlled by a toggle using the TAB button.
+
+
+
