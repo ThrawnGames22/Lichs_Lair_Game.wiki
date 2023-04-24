@@ -1,20 +1,47 @@
-`need to add art and combine all elements of these enemy characters into the one page`
+# Enemy Types & Base Details
 
-# Basic #
-### Zombie ###
-* 100 HP
-* 15 Dmg
-* Slow Speed
-* Walks slowly toward the player, swipe attacks.
+## Basic Enemies
+### Zombie (Grunt)
+![image](https://user-images.githubusercontent.com/74033318/233944321-224e03fc-039f-478d-a4fd-fcb065f2bce4.png)
 
-### Death Knight / Tank ###
-* 200 HP
-* 45 Dmg
-* Average Speed
-* Walks toward the player, greatsword attacks.
+> _Concept art done by Tahlia_
 
-### Imp ###
-* 70 HP
-* 15 Dmg
-* Fast Speed
-* Runs toward the player, swipe attacks.
+> _An undead knight raised by the Lich to be bodies to throw in the way of adventurers, slowing them down or potentially overwhelming them in waves..._
+
+`Base HP: 100`
+
+`Base Dmg: 15`
+
+`Base Speed: Slow`
+
+`Attack Style: slowly tracks toward the player, uses basic swipe attacks`
+
+### Imp (Mobile/Squishy)
+![image](https://user-images.githubusercontent.com/74033318/233944716-2fda56e3-5395-4746-987f-83cf1057878a.png)
+
+> _Concept art by Tahlia_
+
+> _A summoned demonic entity that bows to the Lich, finding great entertainment in torturing adventurers who enter the Lair..._
+
+`Base HP: 70`
+
+`Base Dmg: 15`
+
+`Base Speed: Fast`
+
+`Attack Style: tracks quickly toward the player, uses basic swipe attacks`
+
+### Death Knight (Tank)
+![image](https://user-images.githubusercontent.com/74033318/233945315-0de63f62-f787-47e1-bf8a-303637cf1c0f.png)
+
+> _Turnaround by Tahlia_
+
+> _The larger, more menacing brute created by the Lich, fusing together an undead knight's body with a demonic soul. All it knows to do is kill..._
+
+`Base HP: 200`
+
+`Base Dmg: 45`
+
+`Base Speed: Average/Medium`
+
+`Attack Style: tracks toward the player, uses larger swipe attacks with a greatsword`
