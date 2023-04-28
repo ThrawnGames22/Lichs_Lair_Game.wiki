@@ -3,10 +3,10 @@
 Energy source needed to cast combat spells.
 
 ### Cleave ### 
-Attack swing continues after hitting an enemy, resulting in multiple hits.
+Attack swing continues after hitting an enemy, resulting in multiple enemies being damaged.
 
 ### Pierce ### 
-Attack continues in a straight line after hitting an enemy, resulting in multiple hits.
+Attack continues in a straight line after hitting an enemy, resulting in multiple enemies being damaged.
 
 ### Single Target ### 
 Attack stops after contacting an enemy.
