@@ -53,7 +53,7 @@ The player can walk around the map with WASD and look around with the mouse. The
 
 > _Concept art + Turnaround by Lee, 3D model by Flynn_
 
-> _**A sleepless mage plagued by the darkness, who is learning to embrace it and wield it as a force for good. She was never really good at much when she was younger so when she discovered she was gifted at magic, she did everything she could to get better. One night, while on a field trip for her magic school, the undead legion attacked. With her friends injured and her teacher dead, she had to do something to save them.**_
+> _**A sleepless mage plagued by the darkness, who is learning to embrace it and wield it as a force for good. She was never really good at much when she was younger so when she discovered she was gifted at magic, she did everything she could to get better. One night, while on a field trip for her magic school, the undead legion attacked. With her friends injured and her teacher dead, she knew she had to do something to save them.**_
 
 ***
 
@@ -80,7 +80,7 @@ The player can walk around the map with WASD and look around with the mouse. The
 # Potential Future Concepts #
 
 ## Paladin / Sun Summoner ##
-> _**A golden knight from The Order of Sol, an order of knights dedicated to the eradication of darkness and evil. When the undead legion killed his brethren in the night, he swore an oath to slay every last one of them**_
+> _**A golden knight from The Order of Sol, an order of knights dedicated to the eradication of darkness and evil. When the undead legion killed his brethren in the night, he swore an oath to slay every last one of them.**_
 
 `Base HP: 125`
 
@@ -103,7 +103,7 @@ The player can walk around the map with WASD and look around with the mouse. The
 `Potion: Health`
 
 ## Druid ##
-> _**A devout lover of nature and all its beauty. When Maargotd's magic tainted the forest, she couldn't stand by and watch. In the name of mother nature and all her children, Maargotd shall die.**_
+> _**A devout lover of nature and all its beauty. When the lich's magic tainted the forest, she couldn't stand by and watch. In the name of mother nature and all her children, the lich shall die.**_
 
 `Base HP: 100`
 
@@ -149,7 +149,7 @@ The player can walk around the map with WASD and look around with the mouse. The
 `Potion: Mana`
 
 ## Necromancer / Bone Mage ##
-> _**Earlier today he a part of Maargotd's legion, he decided that killing was mean and meanies aren't very nice.**_
+> _**Earlier today he was a part of Maargotd's legion...he decided that killing was mean and meanies aren't very nice.**_
 
 `Base HP: 100`
 
