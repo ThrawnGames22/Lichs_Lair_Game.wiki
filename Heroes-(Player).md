@@ -84,7 +84,7 @@ The player can walk around the map with WASD and look around with the mouse. The
 
 `Base HP: 125`
 
-`Base Mana: 50`
+`Base Mana: 75`
 
 `Base Speed: Fast`
 
