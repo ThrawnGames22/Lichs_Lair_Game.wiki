@@ -76,3 +76,97 @@ The player can walk around the map with WASD and look around with the mouse. The
 `Pet: Rat`
 
 `Potion: Mana`
+
+# Potential Future Concepts #
+
+## Paladin / Sun Summoner ##
+> _**A golden knight from The Order of Sol, an order of knights dedicated to the eradication of darkness and evil. When the undead legion killed his brethren in the night, he swore an oath to slay every last one of them**_
+
+`Base HP: 125`
+
+`Base Mana: 50`
+
+`Base Speed: Fast`
+
+`Combat Spell 1: Smite, short range, strikes an enemy with golden lightning`
+
+`Combat Spell 2: n/a`
+
+`Utility Spell: Sunlight`
+
+`Weapon: Holy Blade, a gold and silver longsword`
+
+`Trinket: n/a`
+
+`Pet: Falcon`
+
+`Potion: Health`
+
+## Druid ##
+> _**A devout lover of nature and all its beauty. When Maargotd's magic tainted the forest, she couldn't stand by and watch. In the name of mother nature and all her children, Maargotd shall die.**_
+
+`Base HP: 100`
+
+`Base Mana: 100`
+
+`Base Speed: Average`
+
+`Combat Spell 1: Spirit Bite, an animal spirit flies out and bites a target`
+
+`Combat Spell 2: n/a`
+
+`Utility Spell: n/a`
+
+`Weapon: Lively Branch, a staff with growing greenery within it`
+
+`Trinket: n/a`
+
+`Pet: Hare`
+
+`Potion: Health`
+
+## Psionic Prodigy ##
+> _**A small boy, his magical potential is incredible...even terrifying. His teacher tried to kill him in his sleep in fear that the boy would turn evil, this only sped up the process. After decimating his village, the boy searched the lands for a worthy opponent...**_
+
+`Base HP: 50`
+
+`Base Mana: 200`
+
+`Base Speed: slow`
+
+`Combat Spell 1: Crush, an invisible hand grasps an enemy and crushes them with psionic power.`
+
+`Combat Spell 2: Shove, an invisible hand slaps enemies away from you. Cleaves`
+
+`Utility Spell: n/a`
+
+`Weapon: Twister, Using your psionics, snap the neck of an enemy. Ranged`
+
+`Trinket: n/a`
+
+`Pet: n/a`
+
+`Potion: Mana`
+
+## Necromancer / Bone Mage ##
+> _**Earlier today he a part of Maargotd's legion, he decided that killing was mean and meanies aren't very nice.**_
+
+`Base HP: 100`
+
+`Base Mana: 100`
+
+`Base Speed: Average`
+
+`Combat Spell 1: Darkbolt, fire a small ball of dark energy`
+
+`Combat Spell 2: n/a`
+
+`Utility Spell: Summon Skeleton`
+
+`Weapon: Handy Bonker, _rips off his own arm and hits you with it_`
+
+`Trinket: n/a`
+
+`Pet: Hand`
+
+`Potion: n/a`
