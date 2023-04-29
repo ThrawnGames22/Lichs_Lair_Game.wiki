@@ -28,7 +28,7 @@ Enemies will follow the same base design turnaround, except for in the case of b
 
 ## Modelling
 
-Character models are built individually off of turnarounds, with the poly-count for the different character models sitting between 2000-4000.
+Character models are built individually off of turnarounds, with the poly-count for the different character models sitting between 2000-4000. Props can vary depending on size and complexity but should try to keep between 100-1250 polys
 *Build sizes for the character and enemy models to be updated when used within Unity.*
 
 ### Environment
