@@ -115,7 +115,7 @@ The player can walk around the map with WASD and look around with the mouse. The
 
 `Combat Spell 2: n/a`
 
-`Utility Spell: n/a`
+`Utility Spell: Beastform, become fast and slowly regen health`
 
 `Weapon: Lively Branch, a staff with growing greenery within it`
 
