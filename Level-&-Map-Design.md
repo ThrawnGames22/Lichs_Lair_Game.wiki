@@ -10,7 +10,7 @@ These are our goals as concepts, and have not necessarily been explored at an in
 * Rooms will end up in random orders, making every playthrough different. It will also mean that players can't pre-plan their adventure, and will meet challenges regularly
 * Enemies will spawn randomly through code and will not be preplaced (unless it's a boss, which will be preplaced to avoid it being filtered in with the enemy spawns)
 * There will be a new mechanic called **The Darkness**. This will stop players from waiting out cooldowns or wasting time at the end of levels by sending an enemy after them.
-*Add a system that allows the player to select their route through the dungeon by choosing between 1-3 different rooms. This could be done with a 'transition room' with a few doors to pick from, labelled with icons for 'loot', 'fight', 'shop' etc. You would enter the transition room at the end of each room. This lets the player feel like they have more agency and less like "the game just gave them bad RNG".
+* Add a system that allows the player to select their route through the dungeon by choosing between 1-3 different rooms. This could be done with a 'transition room' with a few doors to pick from, labelled with icons for 'loot', 'fight', 'shop' etc. You would enter the transition room at the end of each room. This lets the player feel like they have more agency and less like "the game just gave them bad RNG".
 
 
 # Unique Terrain & Map Elements
