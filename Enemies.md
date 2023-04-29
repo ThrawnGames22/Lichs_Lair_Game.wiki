@@ -1,5 +1,9 @@
 # Enemy Types & Base Details
 
+The enemies in Lich's Lair are created through dark magic, mind control and other heinous methods. Because of this, they tend to fall into the undead, demon, abomination and construct archetypes. Any enemies current or future will stick to this theme.
+
+Enemies can be defined by their HEALTH, DAMAGE, SPEED and ATTACK STYLE. Health being the stat that defines how much damage the enemy can take before dying. Damage is the amount of damage the enemy deals to the player per successful hit, not DPS. Speed defines how fast the enemy moves. Attack style defines how the enemy will attack, what they attack with and how the move in relation to the player.
+
 ## Basic Enemies
 ### Zombie (Grunt)
 ![image](https://user-images.githubusercontent.com/74033318/233944321-224e03fc-039f-478d-a4fd-fcb065f2bce4.png)
