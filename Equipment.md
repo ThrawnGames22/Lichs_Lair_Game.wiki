@@ -19,7 +19,7 @@ Combat Spells are the player’s **main form of DPS**, you can carry two at any 
 Utility spells include effects like teleport, summons, a heal or a buff. They are supposed to allow the player to recover from a mistake and **cost no mana** to cast because of this. **They have cooldowns.** 
 
 ## Weapons ##
-**Weapons deal big damage with a cooldown**. Kills with weapons **restore mana and a portion of health**, allowing the player to keep their mana and health up while fighting. **Weapons are a special move NOT a main damage source**
+**Weapons deal big damage with a cooldown**. Damage with weapons **restore mana and a portion of health**, allowing the player to keep their mana and health up while fighting. **Weapons are a special move NOT a main damage source**. Missed weapon attacks result in a 3 second cooldown.
 
 ## Trinkets ##
 Trinkets provide the player with percentage buffs (eg. +20 Max HP). 
