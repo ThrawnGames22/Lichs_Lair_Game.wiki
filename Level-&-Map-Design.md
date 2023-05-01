@@ -44,6 +44,6 @@ A boulder-like obelisk with magical carvings on it. Approach it and press 'F' to
 
 ### Act 3: The Lich's Legion
 * One big kill arena
-* Focuses on putting the player’s skills to the test in a massive wave brawl
+* Focuses on putting the player’s skills to the test in a big fight
 * No Loot
 * Zombies in high numbers, Imps in medium numbers and a few Death Knights
