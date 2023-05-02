@@ -19,7 +19,7 @@ The player can walk around the map with WASD and look around with the mouse. The
 
 > _Concept art by Lee, 3D model by Flynn_
 
-> _**An adventurer who has experience wielding flames in combat, turning enemies to ashes. When the undead legion attacked her village, she defended them. But as the undead continued to attack, she knew she had to do something. After promising she would return, she left her village in search of a lich!**_
+> _**An adventurer who has experience wielding flames in combat, turning enemies to ashes. When the undead legion attacked her village, she defended them. But as the undead continued to attack each night, she knew she had to do something. After promising she would return, she left her village in search of a lich!**_
 
 ***
 
@@ -53,7 +53,7 @@ The player can walk around the map with WASD and look around with the mouse. The
 
 > _Concept art + Turnaround by Lee, 3D model by Flynn_
 
-> _**A sleepless mage plagued by the darkness, who is learning to embrace it and wield it as a force for good. She was never really good at much when she was younger so when she discovered she was gifted at magic, she did everything she could to get better. One night, while on a field trip for her magic school, the undead legion attacked. With her friends injured and her teacher dead, she knew she had to do something to save them.**_
+> _**Her dark magic keeps her up at night...but she's using its power as a force for good. She was never really good at much when she was younger so when she discovered she was gifted at magic, she did everything she could to get better. One night, while on a field trip for her magic school, the undead legion attacked. With her friends injured and her teacher dead, she knew she had to do something to save them.**_
 
 ***
 
@@ -80,7 +80,7 @@ The player can walk around the map with WASD and look around with the mouse. The
 # Potential Future Concepts #
 
 ## Paladin / Sun Summoner ##
-> _**A golden knight from The Order of Sol, an order of knights dedicated to the eradication of darkness and evil. When the undead legion killed his brethren in the night, he swore an oath to slay every last one of them.**_
+> _**A golden knight from The Order of Sol, an order of knights dedicated to the eradication of darkness and evil. When the undead legion killed his fellow warriors in the night, he swore an oath to slay every last one of them.**_
 
 `Base HP: 125`
 
@@ -103,7 +103,7 @@ The player can walk around the map with WASD and look around with the mouse. The
 `Potion: Health`
 
 ## Druid ##
-> _**A devout lover of nature and all its beauty. When the lich's magic tainted the forest, she couldn't stand by and watch. In the name of mother nature and all her children, the lich shall die.**_
+> _**A devout lover of nature and all its beauty. When the lich's magic tainted the forest and its creatures, she couldn't stand by and watch. There was nothing natural about the stink of undeath coming from the magic; it had to be stopped. In the name of Mother Nature, the lich would be put to rest once again.**_
 
 `Base HP: 100`
 
@@ -111,7 +111,7 @@ The player can walk around the map with WASD and look around with the mouse. The
 
 `Base Speed: Average`
 
-`Combat Spell 1: Spirit Bite, an animal spirit flies out and bites a target`
+`Combat Spell 1: Spirit Strike, an animal spirit flies out and bites/claws a target`
 
 `Combat Spell 2: n/a`
 
@@ -126,7 +126,7 @@ The player can walk around the map with WASD and look around with the mouse. The
 `Potion: Health`
 
 ## Psionic Prodigy ##
-> _**A small boy, his magical potential is incredible...even terrifying. His teacher tried to kill him in his sleep in fear that the boy would turn evil, this only sped up the process. After decimating his village, the boy searched the lands for a worthy opponent...**_
+> _**A small boy, his magical potential is incredible and terrifying. His teacher tried to kill him in his sleep, fearing that the boy would turn evil, this only sped up the process. After decimating his village, the boy arrogantly searched the lands for a worthy opponent...**_
 
 `Base HP: 50`
 
@@ -149,7 +149,7 @@ The player can walk around the map with WASD and look around with the mouse. The
 `Potion: Mana`
 
 ## Necromancer / Bone Mage ##
-> _**Earlier today he was a part of Maargotd's legion...he decided that killing was mean and meanies aren't very nice.**_
+> _**Earlier today he was a part of Maargotd's legion...he decided that Maartogd was a meanie and needs to stop that.**_
 
 `Base HP: 100`
 
