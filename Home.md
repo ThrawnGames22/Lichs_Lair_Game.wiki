@@ -21,3 +21,8 @@ You can write more info here, mainly the meatiest information
 
 You can section out the things from Heading Two into sub-sections with examples, in further depth
 * Images can be added by dragging and dropping them in, or inserting an image in the page editing bar via a URL
+
+
+# IMPORTANT
+
+THE NEW GAME REPO CAN BE FOUND WITH THIS LINK https://github.com/ThrawnGames22/Lichs-Lair-Recovery
