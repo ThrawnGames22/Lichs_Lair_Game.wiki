@@ -26,3 +26,5 @@ You can section out the things from Heading Two into sub-sections with examples,
 # IMPORTANT
 
 THE NEW GAME REPO CAN BE FOUND WITH THIS LINK https://github.com/ThrawnGames22/Lichs-Lair-Recovery
+
+WIKI CLONE : https://github.com/ThrawnGames22/Lichs_Lair_Game.wiki.git
