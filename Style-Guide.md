@@ -8,7 +8,18 @@ Game assets are all developed in a simple cartoon style. The main point is to pr
 
 ### Characters
 
+The characters are designed with simplicity and easy idea translation in mind. The designs focus on simple shapes to make modelling easier and with the knowledge that the pixel shader will obscure any design with too much detail. The character is an explorer and fighter in a magical fantasy world and is designed to be both visually interesting and functional.
+
+The basic shape of the extremities 
+
 Concept art and thumbnailing are done on either a 1080p canvas or A4 Photoshop default size, however, straying from this is fine as none of those finals will be used in game.
+
+![shitty thumnailing FIX ME PLEASE 2](https://user-images.githubusercontent.com/127725811/236618090-a9473ac2-63d1-44f0-866c-e1d5796899f6.jpg)
+![Hero1_Concept](https://user-images.githubusercontent.com/127725811/236618063-adeae2aa-395d-48e9-9474-7d10334e36f1.jpg)
+![concept 2](https://user-images.githubusercontent.com/127725811/236618070-c374a01c-5e6f-460a-8f93-88a4cc332209.jpg)
+> _Hero concepts by Lee_
+ 
+
 Turnarounds for character models all use the same base file at 4200p x 2480p.
 
 ![Picture1](https://user-images.githubusercontent.com/127725811/230406310-b5ceb94d-58eb-49de-8fd0-3166aac9f6a4.png)
