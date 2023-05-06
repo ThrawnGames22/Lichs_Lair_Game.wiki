@@ -106,7 +106,7 @@ _Environmental art & explanations by Chet._
 
 * This was concepts for how the trap may look in game and its purpose were to give players challenges throughout the play throughs. 
 
-## Level Design Looks
+## Level Design Visuals
 
 ### Level 1
 
