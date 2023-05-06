@@ -139,6 +139,14 @@ _Environmental art & explanations by Chet._
 ![Level3_wireframe](https://user-images.githubusercontent.com/127713415/236614657-e35f6b9a-2568-4b7f-94c1-d36ff7d8c05f.PNG)
 > _Build and designed by Chet / Ideated by Chet_
 
+**Final Looks for level 2**
+
+![Level3 1](https://user-images.githubusercontent.com/127713415/236626059-30b9533d-1448-4485-bcca-c81d328fb50d.png)
+![Level3 2](https://user-images.githubusercontent.com/127713415/236626076-be369c9f-7292-4ff7-bd14-e131b6d9631a.png)
+![Level3 3](https://user-images.githubusercontent.com/127713415/236626094-be64f869-fd29-4e86-bec1-a6dbd10545d6.png)
+![Level3 4](https://user-images.githubusercontent.com/127713415/236626103-3853590f-5ca9-4c84-8bb0-4ec66841b482.png)
+> _Built and Finalised by Chet and Josh_
+
 ## VSlice Paintovers
 
 ![Level3_Paint_Over_Scene2](https://user-images.githubusercontent.com/74033318/235345300-657083f3-321d-4e71-9e7a-3f221bb7c643.jpg)
