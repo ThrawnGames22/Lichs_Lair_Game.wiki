@@ -116,7 +116,7 @@ _Environmental art & explanations by Chet._
 
 ### Level 2
 
-![level2](https://user-images.githubusercontent.com/127713415/236614605-c1f8116c-ddbf-40a1-99a5-6fc63d8b4ae2.jpg)
+![level2 jpg](https://user-images.githubusercontent.com/127713415/236615363-3fa3345f-c6cd-4ede-87fd-0ceb60a26ab8.png)
 ![Level2_wireframe](https://user-images.githubusercontent.com/127713415/236614621-9c2ec2de-8be7-48bc-98d0-5728a87aa084.PNG)
 > _Build and designed by Chet_
 
