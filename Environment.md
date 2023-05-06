@@ -117,7 +117,7 @@ _Environmental art & explanations by Chet._
 **Final Looks for level 1**
 
 ![Level1 1](https://user-images.githubusercontent.com/127713415/236616306-3e813f45-3942-4810-a5f4-05dd303fa4bf.png)
-![Level1 2](https://user-images.githubusercontent.com/127713415/236616224-b474a008-b557-4dbe-aa64-8ff959daab7e.png)
+![Level1 3](https://user-images.githubusercontent.com/127713415/236622730-48397593-99b9-4390-9847-4c1820733cf3.png)
 > _Built and Finalised by Chet and Josh_
 
 ### Level 2
