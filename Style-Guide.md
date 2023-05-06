@@ -8,9 +8,9 @@ Game assets are all developed in a simple cartoon style. The main point is to pr
 
 ### Characters
 
-The characters are designed with simplicity and easy idea translation in mind. The designs focus on simple shapes to make modelling easier and with the knowledge that the pixel shader will obscure any design with too much detail. The character is an explorer and fighter in a magical fantasy world and is designed to be both visually interesting and functional.
+The characters are designed with simplicity and easy idea translation in mind. The designs focus on simple shapes to make modelling easier, with the knowledge that the pixel shader will obscure any design with too much detail. The basic shape of the hands and feet are designed with this simplicity in mind, the feet; referred to as *pudding feet* in discussions about character design were a specific point of this. The character is an explorer and fighter in a magical fantasy world and is designed to be both visually interesting and functional.
 
-The basic shape of the extremities 
+The basic shape of the hands and feet are designed with this simplicity in mind, the feet; referred to as *pudding feet* in discussions about character design were a specific point of this.
 
 Concept art and thumbnailing are done on either a 1080p canvas or A4 Photoshop default size, however, straying from this is fine as none of those finals will be used in game.
 
@@ -20,7 +20,7 @@ Concept art and thumbnailing are done on either a 1080p canvas or A4 Photoshop d
 > _Hero concepts by Lee_
  
 
-Turnarounds for character models all use the same base file at 4200p x 2480p.
+Turnarounds for character models all use the same base file at 4200p x 2480p. Except for deliberate alterations characters all have the same head and body shape.
 
 ![Picture1](https://user-images.githubusercontent.com/127725811/230406310-b5ceb94d-58eb-49de-8fd0-3166aac9f6a4.png)
 > _Turnaround base by Lee_
