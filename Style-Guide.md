@@ -100,3 +100,11 @@ Enemy characters use the colour palette below, except for minor artistic accents
 Environment Designs will use the colour palette below. Any lanterns or sources of firelight within the environment will use the orange swatch. Any environment features that are controlled by the lich will use the green in the enemy palette.  
 
 ![Environment Pallette](https://user-images.githubusercontent.com/127725811/230417735-127eaf5c-8019-4f73-9f37-08afa7248d62.png)
+
+### The Bright Green
+
+The main enemy - The Lich - creates and controls all other enemies with mind control. The previously mentioned 'starred' bright green is a stylistic choice used to signify the control The Lich has over the world and the dungeon in particular. The green is used on enemies in exhibitions of their dark magic and around their heads.
+
+It's been conceived that different environment additions could use this colour to tie into the hold that the lich has on the dungeon, making it visibly his lair.
+ ![Basic Concept Art](https://user-images.githubusercontent.com/127725811/236617815-2b9ce22f-3064-4550-b390-ca27454ca207.jpg)
+> _by Lee_
