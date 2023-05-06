@@ -2,7 +2,11 @@
 
 ## Composition Design
 
-`Flynn to write in here`
+When designing the UI layout, we had to figure out how the players were going to play the game and what we needed to provide to help them. In particular, we had to consider what the player always needed to have information on and how intense/fast-paced the game was going to be. Without considering these things, the UI wouldn't be as effective and may even hinder the player.
+
+The components we chose to display to the player were the health and mana bars, the currently equipped combat spells, the current weapon, the current Utility spell, the current potion and the dash cooldown visualiser. The most important of these being the health and mana bars, they display how much health and mana the player has remaining and use extremely bright and contrasting colours so they pop and can be read at a glance. The other UI components are shown because in semester two, you will be constantly swapping items and it may be important to know what you have equipped so you don't forget. Additionally, all of these other components have cooldowns (except for the combat spells), to show this, we have a visual cooldown that appears on each icon to show how much cooldown is remaining; in the second semester, we plan on adding a 'flash' so the player can easily see when something comes off cooldown, even in their peripherals.
+
+Because the game is designed to be very fast-paced, we needed to make sure that the UI and all its details can be read at a glance. To achieve this, the UI is concentrated in one area so the player doesn't need to look all around the screen to find information. A game called Dead By Daylight went through a phase where they made this mistake. They spread out all the UI, which reduced the clutter but also frustrated players and increased eye strain because your eyes were always darting all over the screen. To reduce the impact of clutter, we have kept everything organised in simple groups and used bright colours where necessary. Finally, we placed the UI in the bottom corner of the screen, this reduces the chance of covering the screen because it is a lesser-used area.
 
 ## UI Components
 
