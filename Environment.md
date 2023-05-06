@@ -106,6 +106,24 @@ _Environmental art & explanations by Chet._
 
 * This was concepts for how the trap may look in game and its purpose were to give players challenges throughout the play throughs. 
 
+## Level Design Looks
+
+### Level 1
+
+![Level1](https://user-images.githubusercontent.com/127713415/236614543-eb19c90c-ffd5-4a4e-9784-2329c151e524.jpg)
+![Level1_wireframe](https://user-images.githubusercontent.com/127713415/236614574-3abf1041-742e-42a2-a83d-e3136ed6a024.PNG)
+
+### Level 2
+
+![level2](https://user-images.githubusercontent.com/127713415/236614605-c1f8116c-ddbf-40a1-99a5-6fc63d8b4ae2.jpg)
+![Level2_wireframe](https://user-images.githubusercontent.com/127713415/236614621-9c2ec2de-8be7-48bc-98d0-5728a87aa084.PNG)
+
+### Level 3
+
+![Level3](https://user-images.githubusercontent.com/127713415/236614650-b85dabe5-0013-4c1f-9ae2-963690ed5a7c.jpg)
+![Level3_wireframe](https://user-images.githubusercontent.com/127713415/236614657-e35f6b9a-2568-4b7f-94c1-d36ff7d8c05f.PNG)
+
+
 ## VSlice Paintovers
 
 ![Level3_Paint_Over_Scene2](https://user-images.githubusercontent.com/74033318/235345300-657083f3-321d-4e71-9e7a-3f221bb7c643.jpg)
