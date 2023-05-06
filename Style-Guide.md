@@ -24,6 +24,9 @@ Turnarounds for character models all use the same base file at 4200p x 2480p.
 ![image](https://user-images.githubusercontent.com/74033318/233968497-6c12d162-8c96-43ac-9bfe-a6fe79ee2dd5.png)
 > _Death Knight/Tank enemy by Tahlia_
 
+![Character1_Turnaround_1](https://user-images.githubusercontent.com/127725811/236615982-4d691687-3c7c-4acf-ba71-5d125e82283d.jpg)
+> Main Hero by Lee_
+
 Enemies will follow the same base design turnaround, except for in the case of beefy boi whose body shape is designed over the top of the turnaround to make the character bigger and more muscular.
 
 ## Modelling
