@@ -116,15 +116,22 @@ _Environmental art & explanations by Chet._
 
 **Final Looks for level 1**
 
-![Uploading Level1.1.png…]()
+![Level1 1](https://user-images.githubusercontent.com/127713415/236616306-3e813f45-3942-4810-a5f4-05dd303fa4bf.png)
 ![Level1 2](https://user-images.githubusercontent.com/127713415/236616224-b474a008-b557-4dbe-aa64-8ff959daab7e.png)
-> _Added and Finalised by Chet and Josh_
+> _Built and Finalised by Chet and Josh_
 
 ### Level 2
 
 ![level2 jpg](https://user-images.githubusercontent.com/127713415/236615363-3fa3345f-c6cd-4ede-87fd-0ceb60a26ab8.png)
 ![Level2_wireframe](https://user-images.githubusercontent.com/127713415/236614621-9c2ec2de-8be7-48bc-98d0-5728a87aa084.PNG)
 > _Build and designed by Chet_
+
+**Final Looks for level 2**
+
+![Level2 1](https://user-images.githubusercontent.com/127713415/236616402-32457bea-b69b-452d-a5e7-1b72c01aa131.png)
+![Level2 2](https://user-images.githubusercontent.com/127713415/236616412-c7b1a456-28ec-4e98-be33-3a72e0a5f24b.png)
+![Uploading Level2.3.png…]()
+> _Built and Finalised by Chet and Josh_
 
 ### Level 3
 
