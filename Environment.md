@@ -112,17 +112,19 @@ _Environmental art & explanations by Chet._
 
 ![Level1](https://user-images.githubusercontent.com/127713415/236614543-eb19c90c-ffd5-4a4e-9784-2329c151e524.jpg)
 ![Level1_wireframe](https://user-images.githubusercontent.com/127713415/236614574-3abf1041-742e-42a2-a83d-e3136ed6a024.PNG)
+> _Build and designed by Chet_
 
 ### Level 2
 
 ![level2](https://user-images.githubusercontent.com/127713415/236614605-c1f8116c-ddbf-40a1-99a5-6fc63d8b4ae2.jpg)
 ![Level2_wireframe](https://user-images.githubusercontent.com/127713415/236614621-9c2ec2de-8be7-48bc-98d0-5728a87aa084.PNG)
+> _Build and designed by Chet_
 
 ### Level 3
 
 ![Level3](https://user-images.githubusercontent.com/127713415/236614650-b85dabe5-0013-4c1f-9ae2-963690ed5a7c.jpg)
 ![Level3_wireframe](https://user-images.githubusercontent.com/127713415/236614657-e35f6b9a-2568-4b7f-94c1-d36ff7d8c05f.PNG)
-
+> _Build and designed by Chet_
 
 ## VSlice Paintovers
 
