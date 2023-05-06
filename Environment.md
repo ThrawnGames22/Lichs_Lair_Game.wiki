@@ -122,7 +122,7 @@ _Environmental art & explanations by Chet._
 
 ### Level 3
 
-![Level3 jpg](https://user-images.githubusercontent.com/127713415/236615113-bba066a6-069b-4ee5-97d1-4284edefdd59.png)
+![Level3 jpg-1](https://user-images.githubusercontent.com/127713415/236615648-b18e013a-1049-41a8-a294-13512f22e40e.png)
 ![Level3_wireframe](https://user-images.githubusercontent.com/127713415/236614657-e35f6b9a-2568-4b7f-94c1-d36ff7d8c05f.PNG)
 > _Build and designed by Chet_
 
