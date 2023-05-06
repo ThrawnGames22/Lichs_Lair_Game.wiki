@@ -28,12 +28,23 @@ The characters are represented by their own emblems, and they reflect their kits
 ![ManaBar_FULL](https://user-images.githubusercontent.com/74033318/236614000-a79af9c6-4eb0-428a-bd09-04a3ad8e16df.png)
 
 
-The general art style it grungey and gritty, which is shown in a painterly style with ridged lineart. This makes it seem dirty and less pristine, relating back to the art style.
+The general art style it grungey and gritty, which is shown in a painterly style with ridged lineart. This makes it seem dirty and less pristine, relating back to the art style. There is also a dash icon so that players can see that they have that available, and adds another element to what their capabilities are outside of health, mana, and basic WASD + jump movements.
 
 ### Spells
 
-tba
+![DarkSlash_Ready](https://user-images.githubusercontent.com/74033318/236616874-c3e97c43-bc5a-4767-803d-11a54700cd06.png)
+![Fireball_Ready](https://user-images.githubusercontent.com/74033318/236616890-34e48e1e-5058-4a86-a169-0313696637a3.png)
+![Sunlight_Ready](https://user-images.githubusercontent.com/74033318/236616897-82be2714-f575-4ee6-8d5f-f00a9c057bda.png)
+
+The spells had to clearly reflect the purpose/nature of their mechanics, with the easiest to understanding being fireball. The other two spells, dark slash and sunlight, are represented as a shadowy claw slash shape, and a glowing orb shaped like a sun. They have separate modes, with a dulled effect to show that they're on a cooldown and can't be used again until they've recharged. This means that players can visibly see and understand what they are doing, when they are doing it, and how long until they can do it again. It also reflects our style guide with a more painterly, noisy aesthetic.
 
 ### Inventory Items
 
-tba
+![Bow_UI](https://user-images.githubusercontent.com/74033318/236617157-184c5de5-07f8-4a5f-ab58-882f058f9f65.png)
+![Sword_UI](https://user-images.githubusercontent.com/74033318/236617165-6011eda9-98eb-42c0-b3f2-0d8d760e9450.png)
+![HealthPotion_UI](https://user-images.githubusercontent.com/74033318/236617168-1420cdf2-fdf7-44d1-8fe9-1b6fd1523149.png)
+![ManaPotion_UI](https://user-images.githubusercontent.com/74033318/236617172-68d2fd6a-dc55-4bfe-8cd3-95e1d7f004e7.png)
+
+The health and mana potions, as shown with corresponding colours to the HP and Mana bars shown above, as a classic red and blue. These are recognisable as in-game objects as well as in the inventory/UI system. 
+
+With the same reasoning and practice for the spells, the other inventory items are clear on what they function as. These are classic, basic images of a simplistic sword and bow, so that players know they are basic, default weapons and can look for others that are cooler and are upgraded (beyond the VSlice). 
