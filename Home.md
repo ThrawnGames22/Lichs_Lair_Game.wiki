@@ -5,7 +5,7 @@
 
 [Style Guide](https://github.com/ThrawnGames22/Lichs_Lair_Game/wiki/Style-Guide)
 
-[Characters & the Player](https://github.com/ThrawnGames22/Lichs_Lair_Game/wiki/Player)
+[Characters & the Player](https://github.com/ThrawnGames22/Lichs_Lair_Game/wiki/Heroes-(Player))
 
 ***
 
