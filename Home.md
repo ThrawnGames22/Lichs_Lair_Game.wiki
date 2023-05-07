@@ -1,7 +1,7 @@
 # Welcome to the Lichs Lair Game wiki!
 
 
-[Issue Tracker](https://github.com/ThrawnGames22/Lichs_Lair_Game/wiki/ISSUE-TRACKER)
+[Issue Tracker](https://github.com/ThrawnGames22/Lichs_Lair_Game/issues)
 
 [Style Guide](https://github.com/ThrawnGames22/Lichs_Lair_Game/wiki/Style-Guide)
 
