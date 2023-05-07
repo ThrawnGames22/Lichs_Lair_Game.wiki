@@ -4,6 +4,14 @@
 
 Game assets are all developed in a simple cartoon style. The main point is to produce basic shapes that are still readable to have the best results when the pixel shader is applied. All game assets will be low poly with no texturing – simply flat colours.
 
+We want to have a simple yet memorable style, meaning that key details have to be amplified through basic techniques like contrast and symbolism through colours and recognisable signs or symbols. Key inspirations include Hyper Light Drifter, Hollow Knight, the Souls-Borne franchise, The Binding of Isaac, among a few other similar games and styles. Using smoother shapes and flats rather than high detail means nothing is lost in our pixel shader, but still means that there is a consistency across characters and assets within the game. It also means that images translate easily and are still able to be understood by players.
+
+![image](https://user-images.githubusercontent.com/74033318/236659259-b4642950-29d5-4a5c-b905-169915fb7c46.png)
+![image](https://user-images.githubusercontent.com/74033318/236659285-33cc8ace-0416-4707-b5d2-a3b80e4fa983.png)
+![image](https://user-images.githubusercontent.com/74033318/236659302-8ddcf370-a292-423f-a06e-5f560f4ee6f7.png)
+![image](https://user-images.githubusercontent.com/74033318/236659309-570c46e0-4c25-4b10-a083-fa6735c4f625.png)
+![image](https://user-images.githubusercontent.com/74033318/236659326-fd412541-46d2-4855-9c4d-a17128f4db4a.png)
+
 ## Size and Consistency
 
 ### Characters
