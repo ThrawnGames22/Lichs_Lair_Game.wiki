@@ -39,8 +39,8 @@ It's like a double edged sword, the communication on one hand was active and goi
 As time progressed we also collectively became more relaxed in our check-ins and confirmation of design. To be expected as we all get busier the longer a semester drags on. Which led to further miscommunication.
 
 ## Summary ##
-*We all agree that communication wasn’t always as strong as we’d have liked, despite the amount we committed. This came down to misunderstandings and misinterpretations of core mechanics and design elements, which could’ve been expanded on a bit better by everyone (in terms of suggestions, feedback, and creation of concepts)
-*We also noticed, in reflection, that we started to slowly drop workloads which caused others to pick up more work than necessary. This caused unnecessary stress for multiple members of the group
+* We all agree that communication wasn’t always as strong as we’d have liked, despite the amount we committed. This came down to misunderstandings and misinterpretations of core mechanics and design elements, which could’ve been expanded on a bit better by everyone (in terms of suggestions, feedback, and creation of concepts)
+* We also noticed, in reflection, that we started to slowly drop workloads which caused others to pick up more work than necessary. This caused unnecessary stress for multiple members of the group
 
 # What Would You Have Done Differently #
 ## Tahlia ##
@@ -60,5 +60,5 @@ What I would do differently would be to convey our understanding more clearly an
 Realistically I understand that I simply didn’t have time in a lot of cases to work on this project as much as I wanted to, and so Inext semester I’m only taking 3 units. I also lost track of a lot of organization in the middle of the semester which was difficult to recover from and increase productivity.
 
 ## Summary ##
-*Everyone agrees that we needed to communicate key ideas and concepts significantly better, particularly with our core mechanics and key coding requirements
-*Team planning could’ve been done better individually, as when we all worked together we were on top of our work a lot better. A huge part of the unit is to self-assign tasks, with the team working together with these different parts all aligning. Some of us needed to be held accountable more than others at various times, so we all recognise that in reflection we should’ve stayed on top of our sprints better. Overall, a general sense of self-organisation would’ve been more helpful for everyone individually
+* Everyone agrees that we needed to communicate key ideas and concepts significantly better, particularly with our core mechanics and key coding requirements
+* Team planning could’ve been done better individually, as when we all worked together we were on top of our work a lot better. A huge part of the unit is to self-assign tasks, with the team working together with these different parts all aligning. Some of us needed to be held accountable more than others at various times, so we all recognise that in reflection we should’ve stayed on top of our sprints better. Overall, a general sense of self-organisation would’ve been more helpful for everyone individually
