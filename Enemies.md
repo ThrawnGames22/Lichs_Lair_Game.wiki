@@ -7,8 +7,7 @@ Enemies can be defined by their HEALTH, DAMAGE, SPEED and ATTACK STYLE. Health b
 ## Basic Enemies
 ### Zombie (Grunt)
 ![image](https://user-images.githubusercontent.com/74033318/233944321-224e03fc-039f-478d-a4fd-fcb065f2bce4.png)
-![image](https://user-images.githubusercontent.com/74033318/233976175-7a6913eb-9979-4211-b859-8d3ff2459131.png)
-
+![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/40b7ee6c-0c34-414a-aea5-757aaf92327c)
 > _Concept art done by Tahlia, 3D model done by Flynn_
 
 > _**An undead knight raised by the Lich to be bodies to throw in the way of adventurers, slowing them down or potentially overwhelming them in waves...**_
@@ -39,9 +38,9 @@ Enemies can be defined by their HEALTH, DAMAGE, SPEED and ATTACK STYLE. Health b
 
 ### Death Knight (Tank)
 ![image](https://user-images.githubusercontent.com/74033318/233945315-0de63f62-f787-47e1-bf8a-303637cf1c0f.png) 
-![image](https://user-images.githubusercontent.com/74033318/233946110-afc4c50f-ebfb-4328-9f29-34d5df40748f.png)
+![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/8c416635-1c3e-46e1-9ccb-e7e1488147d9)
 
-> _Turnaround by Tahlia, 3D model done by Flynn_
+> _Turnaround by Tahlia, Sword Design by Lee, 3D model done by Flynn_
 
 > _**The larger, more menacing brute created by the Lich, fusing together an undead knight's body with a demonic soul. All it knows to do is kill...**_
 
