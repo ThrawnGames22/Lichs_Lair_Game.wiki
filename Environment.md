@@ -26,11 +26,20 @@ _Environmental art & explanations by Chet._
 ### Chests
 <img width="471" alt="Screen Shot 2023-04-30 at 4 46 05 pm" src="https://user-images.githubusercontent.com/74033318/235344190-eb038249-85ee-4e84-a3aa-0753a0847f14.png">
 
+![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/0995f765-8703-4c4d-b40b-3a280e52ba92)
+> _Concept Art by Chet, Model by Flynn_
+
 * There were two variations I concepted, with one more simple and in line with a stereotypical dungeon chest, and one that was leaning along the lines of the sinister Lich and appearing more evil. The skull adds this touch, as well as reiterates the undead themes of our dungeons.
 
 ### Flags
 
 <img width="1269" alt="Screen Shot 2023-04-30 at 4 48 05 pm" src="https://user-images.githubusercontent.com/74033318/235344259-1548010a-fb53-43d4-83f0-5573cc81b8f4.png">
+
+![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/b5e64d26-ce48-4184-bb59-6840e5e92f94)
+
+![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/21af9a89-7582-496f-8249-1f4a17cbcd63)
+
+> _Concept Art by Chet, Model by Flynn_
 
 * I created Different variation of the flags, including normal versions in relatively good condition, and a few damaged/torn versions. The purpose of these flags was to create a sense of abandonment, and implies that there have been others here before - or even that something still lurks and is being worshiped and praised.
 * The colours are not definite, but so far these ones are to test out how it can look with a wider variety of colours added. 
@@ -39,12 +48,23 @@ _Environmental art & explanations by Chet._
 ### Vases & Pottery
 ![Vases_Concept](https://user-images.githubusercontent.com/74033318/235344357-7f05cd83-013e-4754-8589-eb0ffc6d310f.jpg)
 
+![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/19e975e3-03e1-4ce6-9b34-5e5ebd340552)
+
+> _Concept Art by Chet, Model by Flynn_
+
 * The idea of the vases was to add in more aesthetic touches to the scenery. The vases were concepted into two parts: the normal and the broken types. The vases also act as a catalyst for players to start thinking about the story of the dungeon, particularly by showing its age, and giving depth to how old and abandoned the dungeon feels.
 * The colours for the vases could change in the final game, but for now it’s more orange/brown so it looks like a baked pot and leans in to a classic terracotta style. 
 
 ### Mushrooms
 
 <img width="478" alt="Screen Shot 2023-04-30 at 4 53 23 pm" src="https://user-images.githubusercontent.com/74033318/235344472-fb5f668c-93a5-45e5-a72e-0b519d580f51.png">
+
+![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/892acbef-e3fe-480f-885c-9019529dd883)
+![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/c6f3f893-a24b-411b-b5bd-a7c3db0a6e15)
+![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/0712778b-6df4-401e-a917-8a460629aecc)
+![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/e695e125-9f79-4f70-bb60-de82f8ae6725)
+
+> _Concept Art by Chet, Models by Flynn_
 
 * Mushrooms were used as an indicator of age and greenery, showcasing how nature is still taking effect inside the dungeon by regrowing and creeping into the spaces that have no human touches. They were later changed to an Easter Egg object, and became something that can be consumed to give players special visual effect and it glows on where they are grown.
 
@@ -72,6 +92,11 @@ _Environmental art & explanations by Chet._
 
 ![Skulls_Concept](https://user-images.githubusercontent.com/74033318/235344923-5508e6eb-fdad-41c9-924a-ea47c630bb4d.jpg)
 ![Skull_Bunched_example](https://user-images.githubusercontent.com/74033318/235344925-f028aa1b-47b9-4eab-a617-54fe0cb3c0c7.jpg)
+![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/f6dcc926-ea57-4560-b901-0e0b94e99e09)
+![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/65eaf468-7f03-4712-8f65-d522685c8fd9)
+![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/fb0b9e82-8da7-4f61-8157-7ea8da6ab931)
+![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/4b621170-d9fc-4765-89b6-cd8c2d3f6f58)
+> _Concept Art by Chet, Models by Flynn_
 
 * I designed different set of skulls so that there’s a sense of variation to how each look, whilst still using the same key assets. The purpose for them was to add more aesthetics to the environmental scene and, again, add more spooky vibes. There’s also a lot that can be done with them to add to the key themes of death, decay and danger, such as the bones of fallen adventurers buried over time or spread apart from combat.
 * There’s further concepts of the bones being piled together, such as being piled into one bunch dangling down wrapped around the ropes and some buried halfway down the floor.
@@ -102,17 +127,19 @@ _Environmental art & explanations by Chet._
 ### Spike Traps
 
 ![SpikeTrap_Concept](https://user-images.githubusercontent.com/74033318/235345265-1884b084-7e06-4bd0-85cb-31b30465b019.jpg)
-> _Concepted by Tahlia_
+![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/a7859c0a-99e1-427a-9335-099fe25c1cf7)
+
+> _Concepted by Tahlia, Model by Flynn_
 
 * This was concepts for how the trap may look in game and its purpose were to give players challenges throughout the play throughs. 
 
 ## Level Design Visuals
 
 ### Level 1
-
+![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/465e1322-0211-436f-8d2f-171d3c2941ff)
 ![Level1](https://user-images.githubusercontent.com/127713415/236614543-eb19c90c-ffd5-4a4e-9784-2329c151e524.jpg)
 ![Level1_wireframe](https://user-images.githubusercontent.com/127713415/236614574-3abf1041-742e-42a2-a83d-e3136ed6a024.PNG)
-> _Build and designed by Chet / Ideated by Flynn_
+> _Build by Chet, Ideated and designed by Flynn (first image)_
 
 **Final Looks for level 1**
 
@@ -122,9 +149,11 @@ _Environmental art & explanations by Chet._
 
 ### Level 2
 
+![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/38aaed04-f499-4062-8d6b-1eb8d5d5227d)
+![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/aa6a898e-2afc-47fb-935a-eb5f1c8afd1e)
 ![level2 jpg](https://user-images.githubusercontent.com/127713415/236615363-3fa3345f-c6cd-4ede-87fd-0ceb60a26ab8.png)
 ![Level2_wireframe](https://user-images.githubusercontent.com/127713415/236614621-9c2ec2de-8be7-48bc-98d0-5728a87aa084.PNG)
-> _Build and designed by Chet / Ideated by Flynn_
+> _Build by Chet, Designed by Flynn (image 1 & 2)_
 
 **Final Looks for level 2**
 
@@ -134,10 +163,10 @@ _Environmental art & explanations by Chet._
 > _Built and Finalised by Chet and Josh_
 
 ### Level 3
-
+![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/f9422c4a-5cc9-411e-a896-f85c09bc3982)
 ![Level3 jpg-1](https://user-images.githubusercontent.com/127713415/236615648-b18e013a-1049-41a8-a294-13512f22e40e.png)
 ![Level3_wireframe](https://user-images.githubusercontent.com/127713415/236614657-e35f6b9a-2568-4b7f-94c1-d36ff7d8c05f.PNG)
-> _Build and designed by Chet / Ideated by Chet_
+> _Build and designed by Chet / Ideated by Chet, Initial Sketch by Flynn (image 1)_
 
 **Final Looks for level 3**
 
