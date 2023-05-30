@@ -66,7 +66,7 @@ Increases max mana by 20 points
 
 ## Pets ##
 ### Chicken ### 
-![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/ddc88619-5d5e-47cd-ab22-d812e45107a0)
+![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/e6c16652-64bc-41c9-8158-3a839f3b56c6)
 > _Model by Flynn_
 ### Rat ### 
 ![image](https://github.com/ThrawnGames22/Lichs_Lair_Game/assets/94119691/fa10148f-b908-4882-a421-b8bf68ae0664)
