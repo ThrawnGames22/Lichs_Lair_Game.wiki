@@ -1,6 +1,6 @@
 # What went right / worked well or better than expected? #
 ## Flynn ##
-Our game had a lot of moving parts and I think we hit most of our goals which is an achievement. The team worked together a lot more seamlessly this semester I feel. The game also was really visually unique and looked awesome, which was really important.
+Our game had a lot of moving parts and I think we hit most of our goals which is an achievement. The team worked together a lot more seamlessly this semester I feel. The game also was really visually unique and looked awesome, which was really important to me.
 
 # What went wrong / didn’t really work? #
 ## Flynn ##
